@@ -23,8 +23,9 @@ DEBIX 4G Board is an add-on board for the DEBIX Model A, DEBIX Model B and DEBIX
 | FPC Jack  | 1 × Flip-type FPC Jack for connection with DEBIX, 19Pin 0.3mm pitch |
 | LED       | 1 × 4G Running Indicator       |
 | Antenna   | 1 × 4G Antenna                 |
-| Dimension | 57mm(L) × 51.3mm(W) × 1.6mm(H) |
 | Power Input | DC 5V/2A                     |
+| Dimension | 57mm(L) × 51.3mm(W) × 1.6mm(H) |
+| Operating Temp. | -20℃ \~ 70℃             |
 | Gross Weight| 90g (±0.5g)                   |
 | Net Weight  | 16g (±0.5g)                   |
 
